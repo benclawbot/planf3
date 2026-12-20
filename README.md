@@ -1,5 +1,8 @@
 # Planf3 — Plans For Fable Five
 
+![Planf3 · Project House](assets/project-house-hero.webp)
+
+
 > **A [Mythos-class](https://www.anthropic.com/news/claude-fable-5-mythos-5) planning meta-skill: one skill that writes, builds, and maintains every plan your agents run.**
 > Built for the agent trifecta: you, your team, and your AI agents.
 
